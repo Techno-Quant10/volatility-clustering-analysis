@@ -6,7 +6,7 @@ A quantitative research project that investigates **volatility clustering** in t
 
 ## Overview
 
-Financial markets exhibit periods of persistently high and low volatility rather than constant variance over time. This phenomenon, known as **volatility clustering**, is explored using daily Nifty 50 data from 2000 to the present.
+Financial markets exhibit periods of persistently high and low volatility rather than constant variance over time. This phenomenon, known as **volatility clustering**, is explored using daily Nifty 50 data from September 2007 to the present.
 
 The project provides both visual and statistical evidence supporting the presence of volatility clustering in equity markets.
 
