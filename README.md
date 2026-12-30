@@ -38,6 +38,16 @@ The analysis includes:
 
 ---
 
+## Charts
+
+![Rolling 21-day and 63-day volatility](figures/2_rolling_volatility.png)
+
+![Autocorrelation of absolute returns](figures/5_acf_absolute_returns.png)
+
+All eight charts from the notebook are in `figures/`.
+
+---
+
 ## Technologies
 
 - Python
@@ -47,6 +57,19 @@ The analysis includes:
 - Seaborn
 - Statsmodels
 - yFinance
+
+---
+
+## Repository Structure
+
+```
+volatility-clustering-analysis/
+|-- volatility_clustering_analysis.ipynb
+|-- figures/                   charts from the notebook
+|-- requirements.txt
+|-- LICENSE
++-- README.md
+```
 
 ---
 
