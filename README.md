@@ -73,6 +73,15 @@ volatility-clustering-analysis/
 
 ---
 
+## How to Run
+
+1. Install the packages: `pip install -r requirements.txt`.
+2. Open the notebook and run all cells. Prices are downloaded from Yahoo Finance, so no other files are needed.
+
+The charts here use data up to 29 December 2026. The notebook always downloads the latest prices, so new results will differ slightly.
+
+---
+
 ## Applications
 
 This project can be used for:
